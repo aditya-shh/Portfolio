@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.022em;
+  }
+
+  code, pre, kbd, samp, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle cybernetic background grid */
+.bg-cyber-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(71, 125, 35, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(71, 125, 35, 0.07) 1px, transparent 1px);
+}
+
+.dark .bg-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(181, 243, 107, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(181, 243, 107, 0.05) 1px, transparent 1px);
+}
+
+/* Print stylesheet for /resume */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
+/* Intro glitch transition & animated binary backdrop */
+@keyframes introGlitchJitter {
+  0% {
+    transform: translate3d(0, 0, 0);
+    filter: contrast(1) brightness(1);
+  }
+  20% {
+    transform: translate3d(-2px, 0, 0);
+    filter: contrast(1.2) brightness(1.08) drop-shadow(-2px 0 0 rgba(0, 255, 102, 0.55));
+  }
+  45% {
+    transform: translate3d(2px, 0, 0);
+    filter: contrast(1.22) brightness(1.06) drop-shadow(2px 0 0 rgba(16, 185, 129, 0.5));
+  }
+  70% {
+    transform: translate3d(-1px, 0, 0);
+    filter: contrast(1.1) brightness(1.02);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    filter: contrast(1) brightness(1);
+  }
+}
+
+@keyframes introGlitchScanline {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.72;
+  }
+  75% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(420%);
+    opacity: 0;
+  }
+}
+
+@keyframes introBinaryScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.intro-glitch-active {
+  animation: introGlitchJitter 420ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+}
+
+.intro-glitch-scan {
+  animation: introGlitchScanline 460ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+}
+
+.intro-binary-scroll {
+  animation: introBinaryScroll 16s linear infinite;
+}
+
+.intro-binary-scroll-reverse {
+  animation: introBinaryScroll 20s linear infinite reverse;
+}
+
+.intro-neon-outline {
+  box-shadow:
+    0 0 0 1px rgba(0, 255, 102, 0.48),
+    0 0 28px rgba(0, 255, 102, 0.16),
+    inset 0 0 24px rgba(0, 255, 102, 0.06);
+}
+
+
