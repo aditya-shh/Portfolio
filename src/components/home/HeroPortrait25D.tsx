@@ -47,7 +47,7 @@ export function HeroPortrait25D() {
   const handleImageError = () => {
     if (activePhotoSrc !== '/images/profile/aditya.png') {
       const img = document.getElementById('hero-portrait-img') as HTMLImageElement;
-      if (img) img.src = '/images/profile/aditya.png';
+      if (img) img.src = '/images/profile/adime.png';
     } else {
       setPhotoFailed(true);
     }
