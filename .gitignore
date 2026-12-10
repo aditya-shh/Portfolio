@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Sensitive and generated files
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.DS_Store
+*.log
