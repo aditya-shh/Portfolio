@@ -1,30 +1,46 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>&lt;/Aditya&gt; — Aditya Raj Shah | Full-Stack Web Developer</title>
+
     <meta
       name="description"
       content="Personal developer portfolio of Aditya Raj Shah (</Aditya>), Full-Stack Web Developer, DevOps Learner, and BE Computer Engineering student at NCIT, Kathmandu, Nepal."
     />
-    <meta property="og:title" content="</Aditya> — Aditya Raj Shah | Full-Stack Web Developer" />
+
+    <meta
+      property="og:title"
+      content="</Aditya> — Aditya Raj Shah "
+    />
     <meta
       property="og:description"
       content="Interactive 3D developer portfolio featuring a realistic project galaxy, interactive computer project browser, certificate wall, and developer command center."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Custom Developer Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Theme Initialization -->
     <script>
       (function () {
         try {
           var saved = localStorage.getItem('aditya-dev-theme');
+
           if (saved === 'light') {
             document.documentElement.classList.remove('dark');
           } else {
@@ -34,9 +50,12 @@
       })();
     </script>
   </head>
-  <body class="bg-[#F7F8F5] text-[#111612] dark:bg-[#050907] dark:text-[#E5E7EB] antialiased selection:bg-[#00FF41] selection:text-[#050907]">
+
+  <body
+    class="bg-[#F7F8F5] text-[#111612] dark:bg-[#050907] dark:text-[#E5E7EB] antialiased selection:bg-[#00FF41] selection:text-[#050907]"
+  >
     <div id="root"></div>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
