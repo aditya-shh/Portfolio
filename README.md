@@ -232,7 +232,7 @@ npm run start
 
 **Aditya Raj Shah**
 - **Website**: [adityarajshah.com.np](https://adityarajshah.com.np)
-- **GitHub**: [@adityashah01](https://github.com/adityashah01)
+- **GitHub**: [@adityashah01](https://github.com/aditya-shh)
 - **LinkedIn**: [Aditya Raj Shah](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/)
 - **Email**: [adityaraj.shh@gmail.com](mailto:adityaraj.shh@gmail.com)
 
